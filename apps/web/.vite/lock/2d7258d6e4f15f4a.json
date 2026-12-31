@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/fm/Desktop/IT-Files/SaaS/apps/web",
+  "configFile": null,
+  "mode": "development",
+  "pid": 44492,
+  "startTime": "darwin:Thu Dec 31 05:03:57 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
